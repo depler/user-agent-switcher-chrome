@@ -6,13 +6,13 @@ Linux / Firefox 162 [Desktop]: Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/2
 Mac OS X / Safari 27 [Desktop]: Mozilla/5.0 (Macintosh; Intel Mac OS X 26_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15
 Windows / IE 11 [Desktop]: Mozilla/5.0 (Windows NT 6.1; WOW64; Trident/7.0; rv:11.0) like Gecko
 Windows / Edge 145 [Desktop]: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.3800.65
-Windows / Chrome 159 [Desktop]: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.57 Safari/537.36
+Windows / Chrome 159 [Desktop]: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.58 Safari/537.36
 Windows / Firefox 153 ESR [Desktop]: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
 
 Android Phone / Firefox 162 [Mobile]: Mozilla/5.0 (Android 17; Mobile; rv:162.0) Gecko/162.0 Firefox/162.0
-Android Phone / Chrome 159 [Mobile]: Mozilla/5.0 (Linux; Android 17; Z832 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.57 Mobile Safari/537.36
+Android Phone / Chrome 159 [Mobile]: Mozilla/5.0 (Linux; Android 17; Z832 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.58 Mobile Safari/537.36
 Android Tablet / Firefox 162 [Mobile]: Mozilla/5.0 (Android 17; Tablet; rv:162.0) Gecko/162.0 Firefox/162.0
-Android Tablet / Chrome 159 [Mobile]: Mozilla/5.0 (Linux; Android 17; SAMSUNG-SM-T377A Build/NMF26X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.57 Mobile Safari/537.36
+Android Tablet / Chrome 159 [Mobile]: Mozilla/5.0 (Linux; Android 17; SAMSUNG-SM-T377A Build/NMF26X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.58 Mobile Safari/537.36
 iPhone / Safari 27 [Mobile]: Mozilla/5.0 (iPhone; CPU OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/14E304 Safari/605.1.15
 iPad / Safari 27 [Mobile]: Mozilla/5.0 (iPad; CPU OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/605.1.15
 
@@ -20,6 +20,6 @@ Google Bot [Bot]: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com
 Twitter Bot [Bot]: Twitterbot/1.0
 Facebook Bot [Bot]: facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)
 PS5 [Other]: Mozilla/5.0 (PlayStation; PlayStation 5/6.50) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.4 Safari/605.1.15
-Curl [Other]: curl/8.23.0
+Curl [Other]: curl/8.24.0
 Wget [Other]: Wget/1.25.0 (linux-gnu)
 
